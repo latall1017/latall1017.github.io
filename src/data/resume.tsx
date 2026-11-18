@@ -186,10 +186,7 @@ export const DATA_EN = {
         "NetworkX",
         "FastAPI",
         "Streamlit",
-        "Gemini Flash",
-        "PyMuPDF",
         "Transformers",
-        "RapidFuzz",
         "Pydantic",
       ],
       links: [
@@ -275,7 +272,7 @@ export const DATA_FR = {
     {
       school: "Université de Rennes",
       href: "https://formations.univ-rennes.fr/parcours/master-mention-mathematiques-et-applications-parcours-calcul-scientifique-et-modelisation",
-      degree: "Master Mathématiques et Applications, parcours CSM",
+      degree: "Master Mathématiques Appliquées, parcours CSM",
       logoUrl: "/logos/univ-rennes.png",
       start: "2024",
       end: "2026",
@@ -283,7 +280,7 @@ export const DATA_FR = {
     {
       school: "Université de Rennes",
       href: "https://formations.univ-rennes.fr/parcours/licence-mention-mathematiques-parcours-mathematiques-et-interactions",
-      degree: "Licence de Mathématiques, parcours Mathématiques et Interactions",
+      degree: "Licence Mathématiques Appliquées, parcours Mathématiques et Interactions",
       logoUrl: "/logos/univ-rennes.png",
       start: "2020",
       end: "2023",
@@ -315,22 +312,18 @@ export const DATA_FR = {
       video: "",
     },
     {
-      title: "DocGraph : Intelligence Documentaire Multi-Sauts et Graph RAG",
+      title: "DocGraph : Intelligence Documentaire et Graph RAG",
       href: "https://github.com/latall1017/docgraph",
       dates: "Septembre 2026 - Novembre 2026",
       active: true,
       description:
-        "Système d'intelligence documentaire et de Graph RAG conçu pour auditer la conformité de dossiers commerciaux complexes (factures, bons de commande, contrats-cadres et avenants). Combine recherche sémantique dense et parcours déterministe de graphe NetworkX via Reciprocal Rank Fusion, atteignant 100 % de succès sur les requêtes multi-sauts et 91.7 % de recall sans hallucination.",
+        "Système d'intelligence documentaire et de Graph RAG conçu pour auditer la conformité de dossiers commerciaux complexes (factures, bons de commande, contrats-cadres et avenants). Combine recherche sémantique et parcours de graphe via Reciprocal Rank Fusion, atteignant 100 % de précision d'audit et 91.7 % de recall sans hallucination.",
       technologies: [
         "Python",
         "Graph RAG",
-        "NetworkX",
         "FastAPI",
         "Streamlit",
-        "Gemini Flash",
-        "PyMuPDF",
         "Transformers",
-        "RapidFuzz",
         "Pydantic",
       ],
       links: [

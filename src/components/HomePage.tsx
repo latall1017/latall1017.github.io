@@ -128,7 +128,7 @@ export default function HomePage() {
     .sort(([, a], [, b]) => a.order - b.order)
     .map(([key]) => key);
 
-  const greeting = lang === "fr" ? `Bonjour, je suis ${DATA.name.split(" ")[0]}` : `Hi, I'm ${DATA.name.split(" ")[0]}`;
+  const greeting = lang === "fr" ? "Hello, je m'appelle Abdoulaye" : `Hi, I'm ${DATA.name.split(" ")[0]}`;
 
   return (
     <main className="min-h-dvh flex flex-col gap-14 relative">
