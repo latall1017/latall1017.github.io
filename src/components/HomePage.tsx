@@ -57,27 +57,27 @@ export default function HomePage() {
                   href={education.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-x-3 justify-between group"
+                  className="flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-x-3 justify-between group"
                 >
                   <div className="flex items-center gap-x-3 flex-1 min-w-0">
                     {education.logoUrl ? (
                       <img
                         src={education.logoUrl}
                         alt={education.school}
-                        className="size-8 md:size-10 p-1 border rounded-full shadow ring-2 ring-border overflow-hidden object-contain flex-none"
+                        className="size-8 sm:size-10 p-1 border rounded-full shadow ring-2 ring-border overflow-hidden object-contain flex-none"
                       />
                     ) : (
-                      <div className="size-8 md:size-10 p-1 border rounded-full shadow ring-2 ring-border bg-muted flex-none" />
+                      <div className="size-8 sm:size-10 p-1 border rounded-full shadow ring-2 ring-border bg-muted flex-none" />
                     )}
                     <div className="flex-1 min-w-0 flex flex-col gap-0.5">
-                      <div className="font-semibold leading-none flex items-center gap-2">
+                      <div className="font-semibold text-sm sm:text-base leading-snug flex items-center gap-1.5 sm:gap-2">
                         {education.school}
                         <ArrowUpRight className="h-3.5 w-3.5 text-muted-foreground opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-200" aria-hidden />
                       </div>
-                      <div className="font-sans text-sm text-muted-foreground">{education.degree}</div>
+                      <div className="font-sans text-xs sm:text-sm text-muted-foreground">{education.degree}</div>
                     </div>
                   </div>
-                  <div className="flex items-center gap-1 text-xs tabular-nums text-muted-foreground text-right flex-none">
+                  <div className="text-xs tabular-nums text-muted-foreground sm:text-right pl-11 sm:pl-0 flex-none">
                     <span>{education.start} - {education.end}</span>
                   </div>
                 </a>
@@ -134,24 +134,24 @@ export default function HomePage() {
     <main className="min-h-dvh flex flex-col gap-14 relative">
       <section id="hero">
         <div className="mx-auto w-full max-w-2xl space-y-8">
-          <div className="gap-2 gap-y-6 flex flex-col md:flex-row justify-between">
-            <div className="gap-2 flex flex-col order-2 md:order-1">
+          <div className="gap-4 gap-y-6 flex flex-col md:flex-row justify-between items-start md:items-center">
+            <div className="gap-2 flex flex-col order-2 md:order-1 flex-1 min-w-0">
               <BlurFadeText
                 key={`greeting-${lang}`}
                 delay={BLUR_FADE_DELAY}
-                className="text-3xl font-semibold tracking-tighter sm:text-4xl lg:text-5xl"
+                className="text-2xl sm:text-4xl lg:text-5xl font-semibold tracking-tighter"
                 yOffset={8}
                 text={greeting}
               />
               <BlurFadeText
                 key={`desc-${lang}`}
-                className="text-muted-foreground max-w-[600px] md:text-lg lg:text-xl"
+                className="text-muted-foreground text-sm sm:text-base md:text-lg lg:text-xl max-w-[600px] leading-relaxed"
                 delay={BLUR_FADE_DELAY}
                 text={DATA.description}
               />
             </div>
-            <BlurFade delay={BLUR_FADE_DELAY} className="order-1 md:order-2">
-              <Avatar className="size-24 md:size-32 border rounded-full shadow-lg ring-4 ring-muted">
+            <BlurFade delay={BLUR_FADE_DELAY} className="order-1 md:order-2 shrink-0">
+              <Avatar className="size-20 sm:size-28 md:size-32 border rounded-full shadow-lg ring-4 ring-muted">
                 <AvatarImage alt={DATA.name} src={DATA.avatarUrl} className="object-top" />
                 <AvatarFallback>{DATA.initials}</AvatarFallback>
               </Avatar>

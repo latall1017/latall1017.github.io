@@ -27,15 +27,15 @@ export default function PhotosSection() {
         </div>
 
         {/* 3 - 1 - 3 Photo Layout */}
-        <div className="flex flex-col gap-3">
+        <div className="flex flex-col gap-2 sm:gap-3">
           {/* Top row: 3 photos */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div className="grid grid-cols-3 gap-2 sm:gap-3">
             {topPhotos.map((photo, idx) => (
               <BlurFade key={photo.src} delay={BLUR_FADE_DELAY * 14 + idx * 0.05}>
                 <img
                   src={photo.src}
                   alt={photo.alt}
-                  className="w-full h-56 sm:h-64 rounded-xl object-cover border border-border shadow-sm hover:scale-[1.02] transition-transform duration-200"
+                  className="w-full h-28 sm:h-64 rounded-lg sm:rounded-xl object-cover border border-border shadow-sm hover:scale-[1.02] transition-transform duration-200"
                   loading="lazy"
                 />
               </BlurFade>
@@ -48,20 +48,20 @@ export default function PhotosSection() {
               <img
                 src={centerPhoto.src}
                 alt={centerPhoto.alt}
-                className="w-full h-64 sm:h-80 rounded-xl object-cover border border-border shadow-md hover:scale-[1.01] transition-transform duration-200"
+                className="w-full h-44 sm:h-80 rounded-lg sm:rounded-xl object-cover border border-border shadow-md hover:scale-[1.01] transition-transform duration-200"
                 loading="lazy"
               />
             </BlurFade>
           )}
 
           {/* Bottom row: 3 photos */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div className="grid grid-cols-3 gap-2 sm:gap-3">
             {bottomPhotos.map((photo, idx) => (
               <BlurFade key={photo.src} delay={BLUR_FADE_DELAY * 14 + (idx + 4) * 0.05}>
                 <img
                   src={photo.src}
                   alt={photo.alt}
-                  className="w-full h-56 sm:h-64 rounded-xl object-cover border border-border shadow-sm hover:scale-[1.02] transition-transform duration-200"
+                  className="w-full h-28 sm:h-64 rounded-lg sm:rounded-xl object-cover border border-border shadow-sm hover:scale-[1.02] transition-transform duration-200"
                   loading="lazy"
                 />
               </BlurFade>

@@ -27,8 +27,8 @@ export default function Navbar() {
     }, 2200);
   };
   return (
-    <div className="pointer-events-none fixed inset-x-0 bottom-4 z-30">
-      <Dock className="z-50 pointer-events-auto relative h-14 p-2 w-fit mx-auto flex gap-2 border bg-card/90 backdrop-blur-3xl shadow-[0_0_10px_3px] shadow-primary/5">
+    <div className="pointer-events-none fixed inset-x-0 bottom-3 sm:bottom-4 z-30 px-2">
+      <Dock className="z-50 pointer-events-auto relative h-12 sm:h-14 p-1.5 sm:p-2 w-fit max-w-[calc(100vw-1.5rem)] mx-auto flex gap-1 sm:gap-2 border bg-card/90 backdrop-blur-3xl shadow-[0_0_10px_3px] shadow-primary/5">
         {DATA.navbar.map((item) => {
           const isExternal = item.href.startsWith("http");
           return (

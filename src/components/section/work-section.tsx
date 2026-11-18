@@ -43,11 +43,11 @@ export default function WorkSection() {
           className="w-full border-b-0 grid gap-2"
         >
           <AccordionTrigger className="hover:no-underline p-0 cursor-pointer transition-colors rounded-none group [&>svg]:hidden">
-            <div className="flex items-center gap-x-3 justify-between w-full text-left">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between w-full text-left gap-1.5 sm:gap-x-3">
               <div className="flex items-center gap-x-3 flex-1 min-w-0">
                 <LogoImage src={work.logoUrl} alt={work.company} />
                 <div className="flex-1 min-w-0 gap-0.5 flex flex-col">
-                  <div className="font-semibold leading-none flex items-center gap-2">
+                  <div className="font-semibold text-sm sm:text-base leading-snug flex items-center gap-1.5 sm:gap-2">
                     {work.company}
                     <span className="relative inline-flex items-center w-3.5 h-3.5">
                       <ChevronRight
@@ -67,19 +67,19 @@ export default function WorkSection() {
                       />
                     </span>
                   </div>
-                  <div className="font-sans text-sm text-muted-foreground">
+                  <div className="font-sans text-xs sm:text-sm text-muted-foreground">
                     {work.title}
                   </div>
                 </div>
               </div>
-              <div className="flex items-center gap-1 text-xs tabular-nums text-muted-foreground text-right flex-none">
+              <div className="text-xs tabular-nums text-muted-foreground sm:text-right pl-11 sm:pl-0 flex-none">
                 <span>
                   {work.start} - {work.end ?? DATA.sections.work.presentLabel}
                 </span>
               </div>
             </div>
           </AccordionTrigger>
-          <AccordionContent className="p-0 ml-13 text-xs sm:text-sm text-muted-foreground">
+          <AccordionContent className="p-0 pl-11 sm:pl-13 pt-2 text-xs sm:text-sm text-muted-foreground leading-relaxed">
             {work.description}
           </AccordionContent>
         </AccordionItem>
