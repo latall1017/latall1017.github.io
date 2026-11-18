@@ -272,7 +272,7 @@ export const DATA_FR = {
     {
       school: "Université de Rennes",
       href: "https://formations.univ-rennes.fr/parcours/master-mention-mathematiques-et-applications-parcours-calcul-scientifique-et-modelisation",
-      degree: "Master Mathématiques Appliquées, parcours CSM",
+      degree: "Master Mathématiques Appliquées",
       logoUrl: "/logos/univ-rennes.png",
       start: "2024",
       end: "2026",
@@ -280,7 +280,7 @@ export const DATA_FR = {
     {
       school: "Université de Rennes",
       href: "https://formations.univ-rennes.fr/parcours/licence-mention-mathematiques-parcours-mathematiques-et-interactions",
-      degree: "Licence Mathématiques Appliquées, parcours Mathématiques et Interactions",
+      degree: "Licence Mathématiques Appliquées",
       logoUrl: "/logos/univ-rennes.png",
       start: "2020",
       end: "2023",
