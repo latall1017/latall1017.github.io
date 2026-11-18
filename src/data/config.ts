@@ -52,45 +52,45 @@ export const CONFIG = {
     radius: "0.625rem",
 
     light: {
-      background: "oklch(1 0 0)",
-      foreground: "oklch(0.145 0 0)",
-      card: "oklch(1 0 0)",
-      cardForeground: "oklch(0.145 0 0)",
-      popover: "oklch(1 0 0)",
-      popoverForeground: "oklch(0.145 0 0)",
-      primary: "oklch(0.205 0 0)",
-      primaryForeground: "oklch(0.985 0 0)",
-      secondary: "oklch(0.97 0 0)",
-      secondaryForeground: "oklch(0.205 0 0)",
-      muted: "oklch(0.97 0 0)",
-      mutedForeground: "oklch(0.556 0 0)",
-      accent: "oklch(0.97 0 0)",
-      accentForeground: "oklch(0.205 0 0)",
+      background: "#f8f8f9",
+      foreground: "#1e1c1d", // Carbon Black
+      card: "#ffffff",
+      cardForeground: "#1e1c1d", // Carbon Black
+      popover: "#ffffff",
+      popoverForeground: "#1e1c1d", // Carbon Black
+      primary: "#8a1a30", // Dark Amaranth
+      primaryForeground: "#ffffff",
+      secondary: "#f0f0f1",
+      secondaryForeground: "#1e1c1d", // Carbon Black
+      muted: "#f0f0f1",
+      mutedForeground: "#605d5e",
+      accent: "#8a1a30", // Dark Amaranth
+      accentForeground: "#ffffff",
       destructive: "oklch(0.577 0.245 27.325)",
-      border: "oklch(0.922 0 0)",
-      input: "oklch(0.922 0 0)",
-      ring: "oklch(0.708 0 0)",
+      border: "#afafaf", // Silver
+      input: "#afafaf", // Silver
+      ring: "#8a1a30", // Dark Amaranth
     },
 
     dark: {
-      background: "oklch(0.18 0 0)",
-      foreground: "oklch(0.985 0 0)",
-      card: "oklch(0.205 0 0)",
-      cardForeground: "oklch(0.985 0 0)",
-      popover: "oklch(0.205 0 0)",
-      popoverForeground: "oklch(0.985 0 0)",
-      primary: "oklch(0.922 0 0)",
-      primaryForeground: "oklch(0.205 0 0)",
-      secondary: "oklch(0.269 0 0)",
-      secondaryForeground: "oklch(0.985 0 0)",
-      muted: "oklch(0.269 0 0)",
-      mutedForeground: "oklch(0.708 0 0)",
-      accent: "oklch(0.269 0 0)",
-      accentForeground: "oklch(0.985 0 0)",
+      background: "#132016", // Evergreen
+      foreground: "#fff9b0", // Custard
+      card: "#1b2d1f",
+      cardForeground: "#fff9b0",
+      popover: "#1b2d1f",
+      popoverForeground: "#fff9b0",
+      primary: "#accc47", // Yellow Green
+      primaryForeground: "#132016", // Evergreen
+      secondary: "#243b2a",
+      secondaryForeground: "#fff9b0",
+      muted: "#1e3223",
+      mutedForeground: "#8fa892",
+      accent: "#accc47", // Yellow Green
+      accentForeground: "#132016",
       destructive: "oklch(0.704 0.191 22.216)",
-      border: "oklch(1 0 0 / 10%)",
-      input: "oklch(1 0 0 / 15%)",
-      ring: "oklch(0.556 0 0)",
+      border: "#27422e",
+      input: "#27422e",
+      ring: "#accc47",
     },
   },
 

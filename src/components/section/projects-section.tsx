@@ -1,10 +1,13 @@
 import BlurFade from "@/components/magicui/blur-fade";
 import { ProjectCard } from "@/components/project-card";
-import { DATA } from "@/data/resume";
+import { getResumeData } from "@/data/resume";
+import { useLanguage } from "@/lib/i18n";
 
 const BLUR_FADE_DELAY = 0.04;
 
 export default function ProjectsSection() {
+    const { lang } = useLanguage();
+    const DATA = getResumeData(lang);
     return (
         <section id="projects">
             <div className="flex min-h-0 flex-col gap-y-8">

@@ -3,22 +3,41 @@
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { ArrowUpRight } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Markdown from "react-markdown";
 
 function ProjectImage({ src, alt }: { src: string; alt: string }) {
+  const [currentSrc, setCurrentSrc] = useState(src);
   const [imageError, setImageError] = useState(false);
 
-  if (!src || imageError) {
+  useEffect(() => {
+    setCurrentSrc(src);
+    setImageError(false);
+  }, [src]);
+
+  const handleError = () => {
+    // If it was in /projects/, fallback to root /
+    if (currentSrc.startsWith("/projects/")) {
+      setCurrentSrc(currentSrc.replace("/projects/", "/"));
+    } else if (!currentSrc.startsWith("/projects/") && !currentSrc.startsWith("http")) {
+      // If it was in root, fallback to /projects/
+      setCurrentSrc(`/projects${currentSrc.startsWith("/") ? "" : "/"}${currentSrc}`);
+    } else {
+      setImageError(true);
+    }
+  };
+
+  if (!currentSrc || imageError) {
     return <div className="w-full h-48 bg-muted" />;
   }
 
   return (
     <img
-      src={src}
+      src={currentSrc}
       alt={alt}
-      className="w-full h-48 object-cover"
-      onError={() => setImageError(true)}
+      className="w-full h-48 object-cover object-center"
+      loading="eager"
+      onError={handleError}
     />
   );
 }

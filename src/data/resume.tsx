@@ -1,28 +1,75 @@
 import { Icons } from "@/components/icons";
-import { House, Library } from "lucide-react";
-import { ReactLight } from "@/components/ui/svgs/reactLight";
-import { NextjsIconDark } from "@/components/ui/svgs/nextjsIconDark";
-import { Typescript } from "@/components/ui/svgs/typescript";
-import { Nodejs } from "@/components/ui/svgs/nodejs";
+import { House } from "lucide-react";
 import { Python } from "@/components/ui/svgs/python";
-import { Golang } from "@/components/ui/svgs/golang";
-import { Postgresql } from "@/components/ui/svgs/postgresql";
 import { Docker } from "@/components/ui/svgs/docker";
 import { Kubernetes } from "@/components/ui/svgs/kubernetes";
-import { Astro } from "@/components/ui/svgs/astro";
+import { Postgresql } from "@/components/ui/svgs/postgresql";
+import { PyTorch, Rust, Cpp, Vllm, LangChain } from "@/components/ui/svgs/ml-icons";
+import type { Language } from "@/lib/i18n";
 
-export const DATA = {
-  name: "Alex Mercer - Software Engineer",
-  initials: "AM",
-  url: "https://alexmercer.dev",
-  location: "Austin, TX",
-  locationLink: "https://www.google.com/maps/place/austin+tx",
-  description:
-    "Full-stack engineer turned indie founder. I love building developer tools, fast UIs, and products people actually use.",
-  summary:
-    "In early 2023, I left a senior engineering role to go all-in on building my own SaaS products. Before that, [I completed a double degree in computer science and business](/#education), [interned at companies like Stripe and Cloudflare](/#work), and [competed in 18+ hackathons](/#hackathons). I also spent a summer in San Francisco as part of a founder residency focused on shipping fast and finding early customers.",
-  avatarUrl: "/picofme.png",
+const sharedData = {
+  name: "Abdoulaye Tall",
+  initials: "AT",
+  url: "https://github.com/latall1017",
+  location: "Rennes, France",
+  locationLink: "https://www.google.com/maps/place/Rennes",
+  avatarUrl: "/photo_portfolio.png",
   ogImage: "/og_image.png",
+  photos: [
+    { src: "/photos/travel-1.jpg", alt: "Rome Basilica dome" },
+    { src: "/photos/travel-2.jpg", alt: "Pop art retro cafe" },
+    { src: "/photos/travel-3.jpg", alt: "Crystal clear lagoon" },
+    { src: "/photos/travel-4.jpg", alt: "Angkor Wat temple" },
+    { src: "/photos/travel-5.jpg", alt: "Historic church altar" },
+    { src: "/photos/travel-6.jpg", alt: "Sunset over the bay" },
+    { src: "/photos/travel-7.jpg", alt: "Tropical palm beach" },
+  ],
+  skills: [
+    { name: "Python", icon: Python },
+    { name: "PyTorch", icon: PyTorch },
+    { name: "Rust", icon: Rust },
+    { name: "C++", icon: Cpp },
+    { name: "vLLM", icon: Vllm },
+    { name: "Docker", icon: Docker },
+    { name: "Kubernetes", icon: Kubernetes },
+    { name: "LangChain", icon: LangChain },
+    { name: "PostgreSQL", icon: Postgresql },
+  ],
+  navbar: [
+    { href: "/", icon: House, label: "Home" },
+  ],
+  contact: {
+    email: "Abdoulaye.tall0501@gmail.com",
+    tel: "+33 7 69 94 72 04",
+    social: {
+      GitHub: {
+        name: "GitHub",
+        url: "https://github.com/latall1017",
+        icon: Icons.github,
+        navbar: true,
+      },
+      LinkedIn: {
+        name: "LinkedIn",
+        url: "https://www.linkedin.com/in/abdoulaye-tall-644546195/",
+        icon: Icons.linkedin,
+        navbar: true,
+      },
+      email: {
+        name: "Email",
+        url: "mailto:Abdoulaye.tall0501@gmail.com",
+        icon: Icons.email,
+        navbar: true,
+      },
+    },
+  },
+};
+
+export const DATA_EN = {
+  ...sharedData,
+  description:
+    "Machine Learning Engineer focused on AI models optimization and production deployment.",
+  summary:
+    "Applied Mathematics graduate from the [University of Rennes](/#education). I spent two years interning at [Luminess](/#work) solving fraud detection and document extraction challenges. For my final-year internship, I joined [OVHcloud](/#work) to build and optimize a production OCR and document extraction API powered by Vision-Language Models.",
   sections: {
     about: { order: 1, enabled: true, heading: "About" },
     work: { order: 2, enabled: true, heading: "Work Experience", presentLabel: "Present" },
@@ -32,13 +79,7 @@ export const DATA = {
       order: 5, enabled: true,
       label: "My Projects",
       heading: "Check out my latest work",
-      text: "I've worked on a variety of projects, from simple websites to complex web applications. Here are a few of my favorites.",
-    },
-    hackathons: {
-      order: 7, enabled: true,
-      label: "Hackathons",
-      heading: "I like building things",
-      text: "During my time in university, I attended {count}+ hackathons. People from around the country would come together and build incredible things in 2-3 days. It was eye-opening to see the endless possibilities brought to life by a group of motivated and passionate individuals.",
+      text: "From training machine learning models to designing end-to-end AI architectures tailored to business requirements. Here are a few of my favorite projects.",
     },
     photos: {
       order: 6, enabled: true,
@@ -48,413 +89,265 @@ export const DATA = {
       order: 8, enabled: true,
       label: "Contact",
       heading: "Get in Touch",
-      text: "Want to chat? Just shoot me a dm with a direct question on twitter and I'll respond whenever I can. I will ignore all soliciting.",
+      text: "Want to chat or discuss opportunities? Feel free to reach out via LinkedIn or email.",
     },
   },
-  photos: [
-    { src: "/photos/photo1.jpg", alt: "Photo 1" },
-    { src: "/photos/photo2.jpg", alt: "Photo 2" },
-    { src: "/photos/photo3.jpg", alt: "Photo 3" },
-    { src: "/photos/photo4.jpg", alt: "Photo 4" },
-    { src: "/photos/photo5.jpg", alt: "Photo 5" },
-    { src: "/photos/photo6.jpg", alt: "Photo 6" },
-    { src: "/photos/photo7.jpg", alt: "Photo 7" },
-    { src: "/photos/photo8.jpg", alt: "Photo 8" },
-    { src: "/photos/photo9.jpg", alt: "Photo 9" },
-  ],
-  skills: [
-    { name: "Astro", icon: Astro },
-    { name: "React", icon: ReactLight },
-    { name: "Next.js", icon: NextjsIconDark },
-    { name: "Typescript", icon: Typescript },
-    { name: "Node.js", icon: Nodejs },
-    { name: "Python", icon: Python },
-    { name: "Go", icon: Golang },
-    { name: "Postgres", icon: Postgresql },
-    { name: "Docker", icon: Docker },
-    { name: "Kubernetes", icon: Kubernetes },
-  ],
-  navbar: [
-    { href: "/", icon: House, label: "Home" },
-    { href: "/blog", icon: Library, label: "Blog" },
-  ],
-  contact: {
-    email: "alex@alexmercer.dev",
-    tel: "+1 512 000 0000",
-    social: {
-      GitHub: {
-        name: "GitHub",
-        url: "https://github.com",
-        icon: Icons.github,
-        navbar: true,
-      },
-      LinkedIn: {
-        name: "LinkedIn",
-        url: "https://linkedin.com",
-        icon: Icons.linkedin,
-        navbar: true,
-      },
-      X: {
-        name: "X",
-        url: "https://x.com",
-        icon: Icons.x,
-        navbar: true,
-      },
-      Youtube: {
-        name: "Youtube",
-        url: "https://youtube.com",
-        icon: Icons.youtube,
-        navbar: true,
-      },
-      email: {
-        name: "Send Email",
-        url: "mailto:alex@alexmercer.dev",
-        icon: Icons.email,
-        navbar: false,
-      },
-    },
-  },
-
   work: [
     {
-      company: "Meridian Labs",
-      href: "https://meridian.so",
-      badges: ["Founder"],
-      location: "Austin, TX",
-      title: "Co-founder & Engineer",
-      logoUrl: "https://avatar.vercel.sh/meridian-labs?size=40",
-      start: "January 2023",
-      end: undefined,
+      company: "OVHcloud",
+      href: "https://www.ovhcloud.com",
+      badges: [],
+      location: "Rennes, France",
+      title: "Machine Learning Engineer (Intern)",
+      logoUrl: "/logos/ovhcloud.png",
+      start: "February 2026",
+      end: "August 2026",
       description:
-        "Building a suite of developer productivity tools focused on local-first architecture and offline sync. Grew to 1,200 paying customers within the first year. Responsible for the full stack - product, engineering, and growth.",
+        "Designed and deployed a production document extraction API in Rust, interfaced with Vision-Language Models (VLMs) served via vLLM with structured outputs. Benchmarked 25 VLMs (up to 38B) across 1,500 documents on 2x NVIDIA L40S GPUs; leveraged FP8, INT8, and INT4 (AWQ/GPTQ) quantization and tensor parallelism (+13 pts accuracy). Integrated real-time Grafana monitoring (latency, throughput, availability) and NER data anonymization.",
     },
     {
-      company: "Stripe",
-      href: "https://stripe.com",
+      company: "Luminess",
+      href: "https://www.luminess.eu",
       badges: [],
-      location: "San Francisco, CA",
-      title: "Software Engineer Intern",
-      logoUrl: "https://www.google.com/s2/favicons?domain=stripe.com&sz=128",
-      start: "May 2022",
-      end: "August 2022",
+      location: "Rennes, France",
+      title: "Data Scientist (Intern)",
+      logoUrl: "/logos/luminess.png",
+      start: "May 2025",
+      end: "September 2025",
       description:
-        "Worked on the Payments Infrastructure team. Built an internal load-testing framework in Go that reduced regression testing time by 60%. Contributed to the migration of legacy billing logic to a new event-driven architecture using Kafka.",
+        "Designed a multi-module confidence scoring and routing system for document workflows. Trained a ResNet-50 encoder via contrastive learning and an XGBoost classifier for image quality assessment. Developed an OCR line reliability predictor (92% F1-score). Exported models to ONNX for production inference and combined predictions with business rules to route documents toward automated validation or human review.",
     },
     {
-      company: "Cloudflare",
-      href: "https://cloudflare.com",
+      company: "Luminess",
+      href: "https://www.luminess.eu",
       badges: [],
-      location: "Remote",
-      title: "Software Engineer Intern",
-      logoUrl: "https://www.google.com/s2/favicons?domain=cloudflare.com&sz=128",
-      start: "September 2021",
-      end: "December 2021",
+      location: "Rennes, France",
+      title: "Data Scientist (Intern)",
+      logoUrl: "/logos/luminess.png",
+      start: "May 2024",
+      end: "September 2024",
       description:
-        "Joined the Workers team during a co-op term. Implemented a new dashboard UI for monitoring Worker invocation metrics using React and D3. Added support for custom error boundaries in the Workers runtime sandbox.",
-    },
-    {
-      company: "Datadog",
-      href: "https://datadoghq.com",
-      badges: [],
-      location: "New York, NY",
-      title: "Software Engineer Intern",
-      logoUrl: "https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128",
-      start: "January 2021",
-      end: "April 2021",
-      description:
-        "Built new alert correlation features in the Incidents product using Python and React. Improved p99 query latency on the metrics explorer by 40% through query plan optimizations in PostgreSQL.",
-    },
-    {
-      company: "Benchling",
-      href: "https://benchling.com",
-      badges: [],
-      location: "San Francisco, CA",
-      title: "Software Engineer Intern",
-      logoUrl: "https://www.google.com/s2/favicons?domain=benchling.com&sz=128",
-      start: "May 2020",
-      end: "August 2020",
-      description:
-        "Worked on the scientific data platform team. Implemented a bulk import pipeline for lab instrument data using TypeScript and AWS Lambda, reducing manual data entry time for research teams by over 80%.",
-    },
-    {
-      company: "Relay Labs",
-      href: "https://relay.app",
-      badges: [],
-      location: "Vancouver, BC",
-      title: "Software Engineer Intern",
-      logoUrl: "https://www.google.com/s2/favicons?domain=relay.app&sz=128",
-      start: "September 2019",
-      end: "December 2019",
-      description:
-        "Early-stage startup building workflow automation tools. Shipped core integrations with Slack, Notion, and GitHub. Designed the initial webhook delivery system in Node.js that handled over 500k events per day at peak.",
+        "Implemented a statistical evaluation framework for OCR reliability. Designed an automated text accuracy scoring pipeline based on Levenshtein distance and Jaccard similarity at line and paragraph granularity.",
     },
   ],
   education: [
     {
-      school: "Founder Fellowship SF",
-      href: "https://foundersfellowship.io",
-      degree: "Cohort 4 - Founder in Residence",
-      logoUrl: "https://avatar.vercel.sh/founder-fellowship?size=40",
-      start: "2023",
-      end: "2023",
+      school: "University of Rennes",
+      href: "https://formations.univ-rennes.fr/parcours/master-mention-mathematiques-et-applications-parcours-calcul-scientifique-et-modelisation",
+      degree: "Master's Degree in Applied Mathematics",
+      logoUrl: "/logos/univ-rennes.png",
+      start: "2024",
+      end: "2026",
     },
     {
-      school: "University of British Columbia",
-      href: "https://ubc.ca",
-      degree: "Bachelor of Science, Computer Science",
-      logoUrl: "https://www.google.com/s2/favicons?domain=ubc.ca&sz=128",
-      start: "2018",
+      school: "University of Rennes",
+      href: "https://formations.univ-rennes.fr/parcours/licence-mention-mathematiques-parcours-mathematiques-et-interactions",
+      degree: "Bachelor's Degree in Applied Mathematics",
+      logoUrl: "/logos/univ-rennes.png",
+      start: "2020",
       end: "2023",
-    },
-    {
-      school: "Simon Fraser University",
-      href: "https://sfu.ca",
-      degree: "Bachelor of Business Administration",
-      logoUrl: "https://www.google.com/s2/favicons?domain=sfu.ca&sz=128",
-      start: "2018",
-      end: "2023",
-    },
-    {
-      school: "International Baccalaureate",
-      href: "https://ibo.org",
-      degree: "IB Diploma",
-      logoUrl: "https://www.google.com/s2/favicons?domain=ibo.org&sz=128",
-      start: "2014",
-      end: "2018",
     },
   ],
   projects: [
     {
-      title: "Stackwise",
-      href: "https://stackwise.dev",
-      dates: "March 2024 - Present",
+      title: "Breast Ultrasound Tumor Segmentation",
+      href: "https://www.kaggle.com/code/abdou1017/yolo-segmentation-project",
+      dates: "October 2025 - December 2025",
       active: true,
       description:
-        "Built an AI-powered code review tool that integrates with GitHub PRs and provides context-aware feedback based on your team's codebase conventions. Used by 300+ engineering teams.",
+        "Trained a YOLO model to detect, segment, and classify breast tumors (benign vs. malignant) from ultrasound scans. Converted binary masks into bounding boxes to build the dataset, evaluated model performance, and analyzed false positives on scans without tumors.",
       technologies: [
-        "Next.js",
-        "TypeScript",
-        "PostgreSQL",
-        "Prisma",
-        "TailwindCSS",
-        "Stripe",
-        "Shadcn UI",
-        "OpenAI API",
+        "Python",
+        "Computer Vision",
+        "YOLO",
+        "Segmentation",
+        "OpenCV",
       ],
       links: [
         {
-          type: "Website",
-          href: "https://stackwise.dev",
+          type: "Kaggle",
+          href: "https://www.kaggle.com/code/abdou1017/yolo-segmentation-project",
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "/example-website.webp",
+      image: "/tumor-segmentation.jpg",
       video: "",
     },
     {
-      title: "Logport",
-      href: "https://logport.io",
-      dates: "October 2023 - February 2024",
+      title: "DocGraph: Multi-Hop Document Intelligence and Graph RAG",
+      href: "https://github.com/latall1017/docgraph",
+      dates: "September 2026 - November 2026",
       active: true,
       description:
-        "Open-source structured logging dashboard for Node.js and Python services. Ingest logs via a lightweight SDK, query them with a SQL-like syntax, and set up alerts in minutes.",
+        "Enterprise document intelligence and Graph RAG system designed to audit complex commercial document packages (invoices, purchase orders, framework contracts, and modifying amendments). It combines dense semantic search with deterministic NetworkX multi-hop traversals via reciprocal rank fusion, achieving 100% multi-hop audit accuracy and 91.7% entity recall without hallucinations.",
       technologies: [
-        "Next.js",
-        "TypeScript",
-        "ClickHouse",
-        "TailwindCSS",
-        "Shadcn UI",
-        "Cloudflare Workers",
+        "Python",
+        "Graph RAG",
+        "NetworkX",
+        "FastAPI",
+        "Streamlit",
+        "Gemini Flash",
+        "PyMuPDF",
+        "Transformers",
+        "RapidFuzz",
+        "Pydantic",
       ],
       links: [
         {
-          type: "Website",
-          href: "https://logport.io",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
           type: "Source",
-          href: "https://github.com/alexmercer-dev/logport",
+          href: "https://github.com/latall1017/docgraph",
           icon: <Icons.github className="size-3" />,
         },
       ],
-      image: "",
-      video: "https://cdn.magicui.design/bento-grid.mp4",
-    },
-    {
-      title: "Formbase",
-      href: "https://formbase.dev",
-      dates: "June 2023 - September 2023",
-      active: true,
-      description:
-        "A headless form backend that handles submissions, spam filtering, file uploads, and email notifications - no server required. Drop in one script tag and you're done.",
-      technologies: [
-        "Astro",
-        "TypeScript",
-        "Cloudflare Workers",
-        "TailwindCSS",
-        "Stripe",
-        "Resend",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://formbase.dev",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Source",
-          href: "https://github.com/alexmercer-dev/formbase",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "/example-website.png",
+      image: "/docgraph.jpg",
       video: "",
-    },
-    {
-      title: "Patchwork",
-      href: "https://patchwork.run",
-      dates: "February 2023 - May 2023",
-      active: false,
-      description:
-        "A visual diff tool for design tokens and Tailwind config changes. Connect it to your repo and get a live preview of how a config change affects every component in your design system.",
-      technologies: [
-        "Next.js",
-        "TypeScript",
-        "TailwindCSS",
-        "Shadcn UI",
-        "Vercel",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://patchwork.run",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "",
-      video: "https://cdn.llm.report/openai-demo.mp4",
-    },
-  ],
-  hackathons: [
-    {
-      title: "PNW Hacks 2022",
-      dates: "October 14th - 16th, 2022",
-      location: "Seattle, Washington",
-      description: "Built a real-time collaborative code review tool using WebSockets and Monaco Editor. Won best developer tool.",
-      image: "https://avatar.vercel.sh/pnw-hacks?size=40",
-      win: "Best Developer Tool",
-      links: [],
-    },
-    {
-      title: "nwHacks 2022",
-      dates: "January 15th - 16th, 2022",
-      location: "Vancouver, BC",
-      description: "Created an accessibility-first browser extension that rewrites complex legal documents into plain English using GPT-3.",
-      image: "https://avatar.vercel.sh/nwhacks-2022?size=40",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2019/mlh-trust-badge-2019-white.svg",
-      links: [],
-    },
-    {
-      title: "HackTheNorth 2021",
-      dates: "September 17th - 19th, 2021",
-      location: "Waterloo, Ontario (Remote)",
-      description: "Built a distributed key-value store in Go with a Raft consensus implementation from scratch. Finalist in the systems track.",
-      image: "https://avatar.vercel.sh/hackthenorth-2021?size=40",
-      links: [
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/alexmercer-dev/raftdb",
-        },
-      ],
-    },
-    {
-      title: "DubHacks 2021",
-      dates: "October 9th - 10th, 2021",
-      location: "Seattle, Washington",
-      description: "Developed a carbon footprint tracker that integrates with Google Maps to suggest lower-emission commute alternatives.",
-      image: "https://avatar.vercel.sh/dubhacks-2021?size=40",
-      win: "Best Sustainability Hack",
-      links: [],
-    },
-    {
-      title: "StormHacks 2021",
-      dates: "April 24th - 25th, 2021",
-      location: "Burnaby, BC (Remote)",
-      description: "Built a multiplayer browser game where players collaboratively debug a shared codebase before a timer runs out.",
-      image: "https://avatar.vercel.sh/stormhacks-2021?size=40",
-      links: [
-        {
-          title: "Devpost",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://devpost.com/software/bugout",
-        },
-      ],
-    },
-    {
-      title: "HackCamp 2020",
-      dates: "November 14th - 15th, 2020",
-      location: "Vancouver, BC (Remote)",
-      description: "Created a CLI tool that automatically generates unit test scaffolding from TypeScript function signatures using static analysis.",
-      image: "https://avatar.vercel.sh/hackcamp-2020?size=40",
-      win: "1st Place Overall",
-      links: [
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/alexmercer-dev/testgen",
-        },
-      ],
-    },
-    {
-      title: "cmd-f 2020",
-      dates: "March 7th - 8th, 2020",
-      location: "Vancouver, BC",
-      description: "Built a mobile-first job board specifically for junior developers, aggregating listings from GitHub Jobs, HN Who's Hiring, and LinkedIn.",
-      image: "https://avatar.vercel.sh/cmd-f-2020?size=40",
-      links: [],
-    },
-    {
-      title: "nwHacks 2020",
-      dates: "January 11th - 12th, 2020",
-      location: "Vancouver, BC",
-      description: "Developed a peer-to-peer study session platform with live video, shared whiteboards, and Pomodoro timers.",
-      image: "https://avatar.vercel.sh/nwhacks-2020?size=40",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2019/mlh-trust-badge-2019-white.svg",
-      links: [],
-    },
-    {
-      title: "HackTheNorth 2019",
-      dates: "September 13th - 15th, 2019",
-      location: "Waterloo, Ontario",
-      description: "Built an API rate-limit visualizer that tracks usage across multiple providers and surfaces anomalies in real time.",
-      image: "https://avatar.vercel.sh/hackthenorth-2019?size=40",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2019/mlh-trust-badge-2019-white.svg",
-      links: [
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/alexmercer-dev/ratelens",
-        },
-      ],
-    },
-    {
-      title: "DeltaHacks V",
-      dates: "January 18th - 19th, 2019",
-      location: "Hamilton, Ontario",
-      description: "Created a VS Code extension that suggests variable names based on type signatures and surrounding code context using a local ML model.",
-      image: "https://avatar.vercel.sh/deltahacks-v?size=40",
-      links: [],
-    },
-    {
-      title: "StormHacks 2019",
-      dates: "March 2nd - 3rd, 2019",
-      location: "Burnaby, BC",
-      description: "Built a network latency heatmap tool that visualises CDN performance across regions using real user data injected via a lightweight JS snippet.",
-      image: "https://avatar.vercel.sh/stormhacks-2019?size=40",
-      win: "Best Infrastructure Hack",
-      links: [],
     },
   ],
 } as const;
+
+export const DATA_FR = {
+  ...sharedData,
+  description:
+    "Ingénieur Machine Learning spécialisé dans l'optimisation et le déploiement en production de modèles d'IA.",
+  summary:
+    "Diplômé en Mathématiques Appliquées de l'[Université de Rennes](/#education). J'ai effectué deux années de stage chez [Luminess](/#work) sur des problématiques de détection de fraude et d'extraction documentaire. Pour mon stage de fin d'études, j'ai rejoint [OVHcloud](/#work) pour concevoir et optimiser une API d'extraction documentaire et d'OCR propulsée par des Vision-Language Models (VLM) en production.",
+  sections: {
+    about: { order: 1, enabled: true, heading: "À propos" },
+    work: { order: 2, enabled: true, heading: "Expériences Professionnelles", presentLabel: "Aujourd'hui" },
+    education: { order: 3, enabled: true, heading: "Formation" },
+    skills: { order: 4, enabled: true, heading: "Compétences" },
+    projects: {
+      order: 5, enabled: true,
+      label: "Mes Projets",
+      heading: "Découvrez mes réalisations",
+      text: "De l'entraînement de modèles de machine learning spécialisés à la conception d'architectures d'IA de bout en bout adaptées aux besoins métier. Voici quelques-uns de mes projets.",
+    },
+    photos: {
+      order: 6, enabled: true,
+      heading: "Mes Voyages Récents",
+    },
+    contact: {
+      order: 8, enabled: true,
+      label: "Contact",
+      heading: "Restons en contact",
+      text: "Vous souhaitez échanger ou discuter d'opportunités ? N'hésitez pas à me contacter via LinkedIn ou par email.",
+    },
+  },
+  work: [
+    {
+      company: "OVHcloud",
+      href: "https://www.ovhcloud.com",
+      badges: [],
+      location: "Rennes, France",
+      title: "Ingénieur Machine Learning (Stagiaire)",
+      logoUrl: "/logos/ovhcloud.png",
+      start: "Février 2026",
+      end: "Août 2026",
+      description:
+        "Conception et déploiement en production d'une API d'extraction documentaire en Rust, interfacée avec des modèles Vision-Langage (VLM) servis via vLLM avec sorties structurées. Benchmark de 25 VLM (jusqu'à 38B) sur 1 500 documents avec 2x GPU NVIDIA L40S ; quantification FP8, INT8, INT4 (AWQ/GPTQ) et parallélisme de tenseurs (+13 pts de précision). Supervision temps réel sous Grafana (latence, débit, disponibilité) et anonymisation de données par NER.",
+    },
+    {
+      company: "Luminess",
+      href: "https://www.luminess.eu",
+      badges: [],
+      location: "Rennes, France",
+      title: "Data Scientist (Stagiaire)",
+      logoUrl: "/logos/luminess.png",
+      start: "Mai 2025",
+      end: "Septembre 2025",
+      description:
+        "Conception d'un système multi-modules de scoring de confiance et de routage de flux documentaires. Entraînement d'un encodeur ResNet-50 par apprentissage contrastif et d'un classifieur XGBoost pour l'évaluation de qualité d'image. Développement d'un prédicteur de fiabilité OCR ligne par ligne (F1-score de 92 %). Export des modèles au format ONNX pour l'inférence en production et association des prédictions à des règles métier pour orienter les documents vers une validation automatique ou une revue humaine.",
+    },
+    {
+      company: "Luminess",
+      href: "https://www.luminess.eu",
+      badges: [],
+      location: "Rennes, France",
+      title: "Data Scientist (Stagiaire)",
+      logoUrl: "/logos/luminess.png",
+      start: "Mai 2024",
+      end: "Septembre 2024",
+      description:
+        "Mise en place d'un framework d'évaluation statistique de la fiabilité OCR. Conception d'un pipeline d'évaluation automatique de précision textuelle basé sur la distance de Levenshtein et la similarité de Jaccard au niveau ligne et paragraphe.",
+    },
+  ],
+  education: [
+    {
+      school: "Université de Rennes",
+      href: "https://formations.univ-rennes.fr/parcours/master-mention-mathematiques-et-applications-parcours-calcul-scientifique-et-modelisation",
+      degree: "Master Mathématiques et Applications, parcours CSM",
+      logoUrl: "/logos/univ-rennes.png",
+      start: "2024",
+      end: "2026",
+    },
+    {
+      school: "Université de Rennes",
+      href: "https://formations.univ-rennes.fr/parcours/licence-mention-mathematiques-parcours-mathematiques-et-interactions",
+      degree: "Licence de Mathématiques, parcours Mathématiques et Interactions",
+      logoUrl: "/logos/univ-rennes.png",
+      start: "2020",
+      end: "2023",
+    },
+  ],
+  projects: [
+    {
+      title: "Segmentation de Tumeurs Mammaires par Échographie",
+      href: "https://www.kaggle.com/code/abdou1017/yolo-segmentation-project",
+      dates: "Octobre 2025 - Décembre 2025",
+      active: true,
+      description:
+        "Entraînement d'un modèle YOLO pour détecter, segmenter et classifier des tumeurs mammaires (bénignes vs malignes) à partir d'échographies. Conversion de masques binaires en boîtes englobantes pour construire le dataset, évaluation des performances et analyse des faux positifs sur des scans sains.",
+      technologies: [
+        "Python",
+        "Computer Vision",
+        "YOLO",
+        "Segmentation",
+        "OpenCV",
+      ],
+      links: [
+        {
+          type: "Kaggle",
+          href: "https://www.kaggle.com/code/abdou1017/yolo-segmentation-project",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/tumor-segmentation.jpg",
+      video: "",
+    },
+    {
+      title: "DocGraph : Intelligence Documentaire Multi-Sauts et Graph RAG",
+      href: "https://github.com/latall1017/docgraph",
+      dates: "Septembre 2026 - Novembre 2026",
+      active: true,
+      description:
+        "Système d'intelligence documentaire et de Graph RAG conçu pour auditer la conformité de dossiers commerciaux complexes (factures, bons de commande, contrats-cadres et avenants). Combine recherche sémantique dense et parcours déterministe de graphe NetworkX via Reciprocal Rank Fusion, atteignant 100 % de succès sur les requêtes multi-sauts et 91.7 % de recall sans hallucination.",
+      technologies: [
+        "Python",
+        "Graph RAG",
+        "NetworkX",
+        "FastAPI",
+        "Streamlit",
+        "Gemini Flash",
+        "PyMuPDF",
+        "Transformers",
+        "RapidFuzz",
+        "Pydantic",
+      ],
+      links: [
+        {
+          type: "Source",
+          href: "https://github.com/latall1017/docgraph",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/docgraph.jpg",
+      video: "",
+    },
+  ],
+} as const;
+
+export function getResumeData(lang: Language = "en") {
+  return lang === "fr" ? DATA_FR : DATA_EN;
+}
+
+export const DATA = DATA_EN;
