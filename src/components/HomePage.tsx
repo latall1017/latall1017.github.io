@@ -152,7 +152,7 @@ export default function HomePage() {
             </div>
             <BlurFade delay={BLUR_FADE_DELAY} className="order-1 md:order-2 shrink-0">
               <Avatar className="size-20 sm:size-28 md:size-32 border rounded-full shadow-lg ring-4 ring-muted">
-                <AvatarImage alt={DATA.name} src={DATA.avatarUrl} className="object-top" />
+                <AvatarImage alt={DATA.name} src={DATA.avatarUrl} className="object-center" />
                 <AvatarFallback>{DATA.initials}</AvatarFallback>
               </Avatar>
             </BlurFade>
