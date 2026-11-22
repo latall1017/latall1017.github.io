@@ -113,6 +113,7 @@ const { baseFontSize } = CONFIG.typography;
     <!-- Primary meta -->
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
+    <meta name="author" content={DATA.name} />
     <link rel="canonical" href={canonicalURL} />
 
     <!-- Robots -->
@@ -130,9 +131,14 @@ const { baseFontSize } = CONFIG.typography;
     <meta property="og:site_name" content={DATA.name} />
     <meta property="og:locale" content={CONFIG.site.locale} />
     <meta property="og:image" content={ogImage} />
+    <meta property="og:image:secure_url" content={ogImage} />
+    <meta property="og:image:alt" content={`${DATA.name} - Portfolio`} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:type" content="image/png" />
+
+    <!-- Fallback / LinkedIn -->
+    <meta name="image" property="og:image" content={ogImage} />
 
     <!-- Twitter -->
     <meta name="twitter:card" content={CONFIG.seo.twitterCard} />

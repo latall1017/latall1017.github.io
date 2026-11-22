@@ -67,7 +67,7 @@ const sharedData = {
 export const DATA_EN = {
   ...sharedData,
   description:
-    "Machine Learning Engineer focused on AI models optimization and production deployment.",
+    "Machine Learning & AI Engineer specializing in LLMs, Vision-Language Models, and high-performance production inference systems.",
   summary:
     "Applied Mathematics graduate from the [University of Rennes](/#education). I spent two years interning at [Luminess](/#work) solving fraud detection and document extraction challenges. For my final-year internship, I joined [OVHcloud](/#work) to build and optimize a production OCR and document extraction API powered by Vision-Language Models.",
   sections: {
@@ -205,7 +205,7 @@ export const DATA_EN = {
 export const DATA_FR = {
   ...sharedData,
   description:
-    "Ingénieur Machine Learning spécialisé dans l'optimisation et le déploiement en production de modèles d'IA.",
+    "Ingénieur Machine Learning & IA spécialisé dans les LLMs, les modèles Vision-Langage et le déploiement d'architectures d'inférence en production.",
   summary:
     "Diplômé en Mathématiques Appliquées de l'[Université de Rennes](/#education). J'ai effectué deux années de stage chez [Luminess](/#work) sur des problématiques de détection de fraude et d'extraction documentaire. Pour mon stage de fin d'études, j'ai rejoint [OVHcloud](/#work) pour concevoir et optimiser une API d'extraction documentaire et d'OCR propulsée par des Vision-Language Models (VLM) en production.",
   sections: {
