@@ -3,7 +3,7 @@ export const CONFIG = {
   // Site Settings
   // ---------------------------------------------------------------------------
   site: {
-    url: "https://abdoulayetall-portfolio.pages.dev",
+    url: "https://latall1017.github.io",
     locale: "fr_FR",
     twitterHandle: "",
   },

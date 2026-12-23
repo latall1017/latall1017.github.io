@@ -10,7 +10,7 @@ import type { Language } from "@/lib/i18n";
 const sharedData = {
   name: "Abdoulaye Tall",
   initials: "AT",
-  url: "https://abdoulayetall-portfolio.pages.dev",
+  url: "https://latall1017.github.io",
   location: "Rennes, France",
   locationLink: "https://www.google.com/maps/place/Rennes",
   avatarUrl: "/photo_portfolio.png",
